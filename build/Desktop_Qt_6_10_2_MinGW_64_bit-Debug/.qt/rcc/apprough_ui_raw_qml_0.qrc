@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/qt/qml/rough_ui/">
+    <file alias="Main.qml">D:/Downloads/Qt/projects/AgroMart-main/Main.qml</file>
+    <file alias="Page2.qml">D:/Downloads/Qt/projects/AgroMart-main/Page2.qml</file>
+  </qresource>
+</RCC>
+

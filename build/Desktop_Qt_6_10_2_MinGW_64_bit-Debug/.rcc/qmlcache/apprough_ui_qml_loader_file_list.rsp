@@ -1,0 +1,6 @@
+--resource
+D:/Downloads/Qt/projects/AgroMart-main/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qmake_rough_ui.qrc
+--resource
+D:/Downloads/Qt/projects/AgroMart-main/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/apprough_ui_raw_qml_0.qrc
+/qt/qml/rough_ui/Main.qml
+/qt/qml/rough_ui/Page2.qml

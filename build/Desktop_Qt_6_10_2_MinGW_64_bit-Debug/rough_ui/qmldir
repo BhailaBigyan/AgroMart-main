@@ -1,0 +1,7 @@
+module rough_ui
+typeinfo apprough_ui.qmltypes
+prefer :/qt/qml/rough_ui/
+Main 254.0 Main.qml
+Page2 254.0 Page2.qml
+depends QtQuick
+

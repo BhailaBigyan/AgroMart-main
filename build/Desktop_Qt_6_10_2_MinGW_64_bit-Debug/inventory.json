@@ -1,0 +1,23 @@
+[
+    {
+        "category": "Green",
+        "name": "Cabbage",
+        "price": 40,
+        "stock": 996,
+        "unit": "kg"
+    },
+    {
+        "category": "Green",
+        "name": "Potato",
+        "price": 30,
+        "stock": 993,
+        "unit": "Kg"
+    },
+    {
+        "category": "Vegetables",
+        "name": "Cauli",
+        "price": 120,
+        "stock": 94,
+        "unit": "kg"
+    }
+]

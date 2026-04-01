@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/rough_ui">
+    <file alias="qmldir">D:/Downloads/Qt/projects/AgroMart-main/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/rough_ui/qmldir</file>
+  </qresource>
+</RCC>
+

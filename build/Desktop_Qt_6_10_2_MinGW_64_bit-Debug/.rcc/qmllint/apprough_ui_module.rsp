@@ -1,0 +1,14 @@
+-I
+D:/Downloads/Qt/projects/AgroMart-main/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug
+-I
+D:/Downloads/Qt/projects/AgroMart-main/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/rough_ui
+-I
+D:/Downloads/Qt/projects/AgroMart-main/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug
+-I
+C:/Qt/6.10.2/mingw_64/qml
+--resource
+D:/Downloads/Qt/projects/AgroMart-main/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qmake_rough_ui.qrc
+--resource
+D:/Downloads/Qt/projects/AgroMart-main/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/apprough_ui_raw_qml_0.qrc
+--module
+rough_ui
